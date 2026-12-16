@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: overlay-integer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/overlay-integer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_overlay_integer
+    libfuzzer: true
+    timeout: 5

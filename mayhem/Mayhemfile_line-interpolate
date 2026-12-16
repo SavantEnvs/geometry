@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: line-interpolate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/line-interpolate/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_line_interpolate
+    libfuzzer: true
+    timeout: 5

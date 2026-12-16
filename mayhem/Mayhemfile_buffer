@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: buffer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/buffer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_buffer
+    libfuzzer: true
+    timeout: 5

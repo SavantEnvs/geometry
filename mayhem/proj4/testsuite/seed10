@@ -1,0 +1,2 @@
+Žƒü¿+proj=longlat +datum=WGS84 +no_defs
++proj=merc +ellps=WGS84

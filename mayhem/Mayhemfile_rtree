@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: rtree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtree/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rtree
+    libfuzzer: true
+    timeout: 5

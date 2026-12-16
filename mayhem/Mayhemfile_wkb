@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: wkb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wkb/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_wkb
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: overlay-areal
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/overlay-areal/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_overlay_areal
+    libfuzzer: true
+    timeout: 5

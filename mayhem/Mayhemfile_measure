@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: measure
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/measure/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_measure
+    libfuzzer: true
+    timeout: 5

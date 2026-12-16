@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: validity
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/validity/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_validity
+    libfuzzer: true
+    timeout: 5

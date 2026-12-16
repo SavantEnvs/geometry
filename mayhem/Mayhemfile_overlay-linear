@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: overlay-linear
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/overlay-linear/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_overlay_linear
+    libfuzzer: true
+    timeout: 5

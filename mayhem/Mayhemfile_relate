@@ -1,0 +1,9 @@
+project: savantenvs/geometry
+target: relate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/relate/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_relate
+    libfuzzer: true
+    timeout: 5
